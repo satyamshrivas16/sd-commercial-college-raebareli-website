@@ -1,0 +1,12 @@
+{
+  "name": "reeldost",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Instagram auto-DM, lead capture and AI reels for creators and small businesses",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "DEV_LOGIN=1 JOBS=off node --no-warnings --env-file-if-exists=.env server.js",
+    "test": "node --no-warnings --test tests/app.test.js"
+  }
+}
